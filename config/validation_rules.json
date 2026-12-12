@@ -1,0 +1,37 @@
+{
+  "unique": [
+    {"file": "customers.csv", "column": "Customer_ID"},
+    {"file": "employees_test.csv", "column": "employee_id"}
+  ],
+  "references": [
+    {
+      "file": "orders.csv",
+      "column": "Customer_ID",
+      "reference_file": "customers.csv",
+      "reference_column": "Customer_ID"
+    }
+  ],
+  "required": [
+    {"file": "orders.csv", "column": "Customer_ID"}
+  ],
+    "amount_reconciliation": {
+    "orders_file": "orders.csv",
+    "order_id_column": "Order_ID",
+    "order_amount_column": "Order_Amount",
+    "order_status_column": "Order_Status",
+    "payments_file": "payments.csv",
+    "payment_order_id_column": "Order_ID",
+    "payment_amount_column": "Payment_Amount",
+    "payment_status_column": "Payment_Status",
+    "successful_status": "Successful",
+    "follow_up_order_statuses": ["Shipped", "Delivered"]
+    },
+
+    "refund_reconciliation": {
+    "file": "refunds.csv",
+    "order_id_column": "Order_ID",
+    "amount_column": "Refund_Amount",
+    "status_column": "Refund_Status",
+    "completed_status": "Completed"
+    }
+}

@@ -1,0 +1,151 @@
+Refund_ID,Order_ID,Refund_Date,Refund_Amount,Refund_Status,Refund_Reason
+REF0001,ORD0821,2025-12-04,6842.33,Rejected,Customer request
+REF0002,ORD0732,2025-05-24,1378.64,Completed,Order cancellation
+REF0003,ORD0226,2025-07-07,6314.06,Pending,Order cancellation
+REF0004,ORD0474,2025-12-21,6364.39,Completed,Damaged product
+REF0005,ORD0386,2025-02-03,4529.06,Failed,Product quality issue
+REF0006,ORD0906,2025-09-27,105.74,Failed,Product quality issue
+REF0007,ORD0852,2025-11-12,6516.76,Failed,Product quality issue
+REF0008,ORD0373,2025-03-26,12723.12,Rejected,Damaged product
+REF0009,ORD0163,2025-08-16,1315.74,Completed,Product quality issue
+REF0010,ORD0228,2025-04-19,2296.19,Pending,Damaged product
+REF0011,ORD0901,2025-08-12,288.31,Pending,Wrong product delivered
+REF0012,ORD0004,2025-03-14,13261.06,Pending,Wrong product delivered
+REF0013,ORD0867,2025-03-16,1762.01,Failed,Wrong product delivered
+REF0014,ORD0710,2026-01-02,3023.97,Pending,Product quality issue
+REF0015,ORD0490,2025-10-09,4770.77,Completed,Damaged product
+REF0016,ORD0952,2025-03-04,3465.56,Rejected,Order cancellation
+REF0017,ORD0705,2025-07-13,230.32,Completed,Partial refund
+REF0018,ORD0046,2025-05-24,1865.43,Failed,Damaged product
+REF0019,ORD0234,2025-05-03,3791.14,Completed,Damaged product
+REF0020,ORD0746,2025-06-23,7230.98,Rejected,Product quality issue
+REF0021,ORD0398,2025-06-13,6233.33,Failed,Order cancellation
+REF0022,ORD0757,2025-01-18,2597.67,Failed,Damaged product
+REF0023,ORD0280,2025-09-11,914.63,Pending,Product quality issue
+REF0024,ORD0788,2025-08-18,7101.8,Failed,Damaged product
+REF0025,ORD0703,2025-10-06,1642.43,Rejected,Partial refund
+REF0026,ORD0132,2025-07-01,2475.05,Failed,Order cancellation
+REF0027,ORD0616,2025-07-22,8443.59,Rejected,Order cancellation
+REF0028,ORD0182,2025-05-26,2409.26,Failed,Partial refund
+REF0029,ORD0414,2025-08-29,664.85,Pending,Wrong product delivered
+REF0030,ORD0921,2025-11-13,5486.49,Failed,Order cancellation
+REF0031,ORD0103,2025-10-23,745.32,Completed,Wrong product delivered
+REF0032,ORD0303,2025-05-05,3081.73,Failed,Partial refund
+REF0033,ORD0431,2025-02-06,4475.3,Rejected,Damaged product
+REF0034,ORD0400,2025-07-31,7227.56,Completed,Order cancellation
+REF0035,ORD0216,2025-10-21,10963.74,Pending,Product quality issue
+REF0036,ORD0785,2025-08-13,8222.36,Pending,Wrong product delivered
+REF0037,ORD0114,2025-04-10,3016.24,Completed,Wrong product delivered
+REF0038,ORD0874,2025-12-24,1691.46,Rejected,Partial refund
+REF0039,ORD0826,2025-12-01,3647.48,Failed,Product quality issue
+REF0040,ORD0973,2025-12-03,4359.72,Completed,Partial refund
+REF0041,ORD0990,2025-04-05,753.73,Failed,Product quality issue
+REF0042,ORD0418,2025-07-22,3994.78,Failed,Product quality issue
+REF0043,ORD0556,2025-07-17,2073.33,Pending,Order cancellation
+REF0044,ORD0017,2025-11-30,11242.92,Completed,Order cancellation
+REF0045,ORD0335,2025-09-21,1221.9,Pending,Product quality issue
+REF0046,ORD0267,2025-04-28,4116.4,Pending,Partial refund
+REF0047,ORD0316,2025-04-07,3981.9,Rejected,Partial refund
+REF0048,ORD0858,2025-05-16,3800.55,Completed,Customer request
+REF0049,ORD0093,2025-07-26,6874.68,Pending,Product quality issue
+REF0050,ORD0437,2025-07-30,1585.61,Rejected,Product quality issue
+REF0051,ORD0326,2025-05-05,8448.62,Rejected,Customer request
+REF0052,ORD0137,2025-08-16,5850.29,Rejected,Customer request
+REF0053,ORD0891,2025-07-10,3415.97,Rejected,Partial refund
+REF0054,ORD0989,2025-08-23,5349.09,Failed,Product quality issue
+REF0055,ORD0065,2025-07-15,520.78,Rejected,Product quality issue
+REF0056,ORD0485,2025-11-17,227.49,Rejected,Order cancellation
+REF0057,ORD0547,2025-05-07,6004.15,Completed,Order cancellation
+REF0058,ORD0905,2025-09-24,6233.74,Rejected,Order cancellation
+REF0059,ORD0525,2026-01-03,1130.1,Rejected,Wrong product delivered
+REF0060,ORD0215,2025-10-26,2244.5,Pending,Damaged product
+REF0061,ORD0519,2025-04-07,9900.59,Failed,Partial refund
+REF0062,ORD0611,2025-10-15,4675.79,Completed,Partial refund
+REF0063,ORD0997,2025-02-17,1015.31,Rejected,Customer request
+REF0064,ORD0438,2025-12-31,131.07,Completed,Product quality issue
+REF0065,ORD0676,2025-07-20,2347.91,Pending,Order cancellation
+REF0066,ORD0470,2025-06-12,8568.4,Failed,Partial refund
+REF0067,ORD0129,2025-07-31,1652.75,Pending,Partial refund
+REF0068,ORD0596,2025-12-30,1503.32,Rejected,Damaged product
+REF0069,ORD0717,2025-03-18,1186.29,Rejected,Partial refund
+REF0070,ORD0805,2025-12-28,11541.8,Pending,Partial refund
+REF0071,ORD0850,2025-10-18,11936.51,Completed,Wrong product delivered
+REF0072,ORD0285,2025-10-21,6083.51,Rejected,Customer request
+REF0073,ORD0210,2025-04-19,3542.91,Rejected,Order cancellation
+REF0074,ORD0562,2025-06-02,5191.15,Completed,Customer request
+REF0075,ORD0099,2025-03-10,1425.83,Completed,Customer request
+REF0076,ORD0047,2025-07-13,5888.22,Completed,Partial refund
+REF0077,ORD0993,2025-10-28,4947.56,Failed,Damaged product
+REF0078,ORD0027,2025-09-11,5445.65,Pending,Wrong product delivered
+REF0079,ORD0399,2025-06-06,403.78,Failed,Wrong product delivered
+REF0080,ORD0331,2025-07-02,2501.29,Pending,Damaged product
+REF0081,ORD0133,2025-07-13,2483.57,Pending,Order cancellation
+REF0082,ORD0912,2025-04-03,6820.09,Failed,Order cancellation
+REF0083,ORD0425,2025-07-10,1479.92,Pending,Product quality issue
+REF0084,ORD0220,2025-05-09,10608.95,Completed,Wrong product delivered
+REF0085,ORD0923,2025-06-21,6027.78,Failed,Customer request
+REF0086,ORD0208,2025-08-10,332.93,Failed,Damaged product
+REF0087,ORD0100,2025-07-13,1605.59,Rejected,Damaged product
+REF0088,ORD0678,2025-09-13,9190.19,Pending,Damaged product
+REF0089,ORD0120,2025-03-18,4021.53,Pending,Wrong product delivered
+REF0090,ORD0421,2025-10-16,1768.9,Rejected,Wrong product delivered
+REF0091,ORD0738,2025-02-15,2810.7,Rejected,Wrong product delivered
+REF0092,ORD0759,2025-10-16,790.65,Rejected,Order cancellation
+REF0093,ORD0600,2025-01-24,4060.96,Rejected,Customer request
+REF0094,ORD0870,2025-05-02,5643.85,Rejected,Customer request
+REF0095,ORD0044,2026-01-07,246.85,Pending,Customer request
+REF0096,ORD0539,2025-07-10,1547.06,Pending,Wrong product delivered
+REF0097,ORD0808,2025-09-17,8019.04,Pending,Damaged product
+REF0098,ORD0212,2025-09-14,3271.2,Completed,Customer request
+REF0099,ORD0751,2026-01-06,7551.67,Completed,Product quality issue
+REF0100,ORD0542,2025-03-07,12854.19,Completed,Partial refund
+REF0101,ORD0204,2025-02-14,12751.93,Completed,Customer request
+REF0102,ORD0072,2025-01-28,2278.63,Rejected,Customer request
+REF0103,ORD0922,2025-12-26,10261.76,Completed,Order cancellation
+REF0104,ORD0968,2026-01-01,4173.91,Rejected,Product quality issue
+REF0105,ORD0262,2026-01-08,867.27,Failed,Damaged product
+REF0106,ORD0242,2025-11-22,5506.42,Completed,Order cancellation
+REF0107,ORD0515,2025-02-14,2824.14,Failed,Wrong product delivered
+REF0108,ORD0862,2025-12-16,1614.66,Rejected,Product quality issue
+REF0109,ORD0690,2025-03-07,1162.13,Failed,Order cancellation
+REF0110,ORD0668,2025-08-24,545.72,Failed,Wrong product delivered
+REF0111,ORD0947,2025-08-05,7711.89,Rejected,Wrong product delivered
+REF0112,ORD0815,2025-04-01,752.46,Completed,Damaged product
+REF0113,ORD0358,2025-02-20,1938.61,Failed,Wrong product delivered
+REF0114,ORD0376,2025-07-30,2560.0,Completed,Partial refund
+REF0115,ORD0964,2025-09-14,3208.94,Rejected,Partial refund
+REF0116,ORD0124,2025-07-12,2930.79,Rejected,Customer request
+REF0117,ORD0066,2025-04-12,709.41,Pending,Damaged product
+REF0118,ORD0493,2025-05-03,4450.63,Rejected,Customer request
+REF0119,ORD0709,2025-06-04,2799.08,Completed,Damaged product
+REF0120,ORD0680,2025-09-18,11317.62,Pending,Order cancellation
+REF0121,ORD0608,2025-11-10,4921.84,Rejected,Partial refund
+REF0122,ORD0199,2025-07-16,2360.97,Rejected,Wrong product delivered
+REF0123,ORD0074,2025-09-08,2267.86,Failed,Order cancellation
+REF0124,ORD0453,2025-08-30,11725.14,Failed,Customer request
+REF0125,ORD0006,2025-05-20,2883.96,Pending,Damaged product
+REF0126,ORD0533,2025-06-23,976.97,Completed,Wrong product delivered
+REF0127,ORD0113,2026-01-28,1272.41,Failed,Product quality issue
+REF0128,ORD0909,2025-12-11,562.5,Failed,Order cancellation
+REF0129,ORD0816,2025-10-06,6418.13,Pending,Customer request
+REF0130,ORD0772,2025-08-07,11107.97,Failed,Customer request
+REF0131,ORD0744,2026-01-07,1976.43,Rejected,Damaged product
+REF0132,ORD0597,2025-08-18,8476.36,Pending,Partial refund
+REF0133,ORD0255,2025-08-09,9634.37,Completed,Customer request
+REF0134,ORD0125,2025-08-07,7217.53,Failed,Order cancellation
+REF0135,ORD0037,2026-01-07,7276.01,Failed,Wrong product delivered
+REF0136,ORD0264,2025-03-10,7706.39,Completed,Damaged product
+REF0137,ORD0902,2025-07-07,4763.58,Failed,Customer request
+REF0138,ORD0787,2025-05-17,12737.95,Failed,Order cancellation
+REF0139,ORD0370,2025-05-03,1136.5,Completed,Product quality issue
+REF0140,ORD0107,2025-04-13,2098.14,Failed,Customer request
+REF0141,ORD0589,2025-02-25,6072.53,Failed,Customer request
+REF0142,ORD0147,2025-05-22,3166.36,Completed,Customer request
+REF0143,ORD0388,2025-12-31,3229.02,Failed,Partial refund
+REF0144,ORD0498,2025-09-09,4088.08,Failed,Customer request
+REF0145,ORD0586,2025-11-18,481.35,Completed,Damaged product
+REF0146,ORD0606,2025-11-01,5985.97,Rejected,Product quality issue
+REF0147,ORD0868,2026-01-22,1796.27,Failed,Order cancellation
+REF0148,ORD0869,2025-09-13,972.86,Pending,Customer request
+REF0149,ORD0118,2026-01-20,2909.5,Failed,Partial refund
+REF0150,ORD0795,2025-04-08,3916.7,Failed,Damaged product
